@@ -11,7 +11,7 @@ const Hero = ({id}) => {
 ["mailto:ajincraju@gmail.com", "https://www.linkedin.com/in/ajin-chundakkattu-raju-96a9ba279/", "https://github.com/BlazeGaming456"]
 
 > Ajin.resume
-"/resume.pdf"
+"/resume_august.pdf"
 
 > Ajin.interests
 ["badminton", "travelling", "reading", "movies"]
@@ -66,7 +66,7 @@ const Hero = ({id}) => {
                 View Projects
               </a>
               <a
-                href='/resume.pdf'
+                href='/resume_august.pdf'
                 target='_blank'
                 className='px-4 py-2 rounded-lg border border-[#00f5a0] text-[#00f5a0] hover:bg-[#00f5a0] hover:text-black transition'
               >
