@@ -24,7 +24,7 @@ const CodeEditor = ({ language, code, setCode, readOnly = false }) => {
     monaco.languages.registerLinkProvider(language, {
       provideLinks: () => {
         const links = []
-        const regex = /(https?:\/\/[^\s"]+|mailto:[^\s"]+|\/resume\.pdf)/g
+        const regex = /(https?:\/\/[^\s"]+|mailto:[^\s"]+|\/resume_august\.pdf)/g
         const lines = code.split('\n')
 
         lines.forEach((line, i) => {
@@ -32,8 +32,8 @@ const CodeEditor = ({ language, code, setCode, readOnly = false }) => {
           while ((m = regex.exec(line)) !== null) {
             let url = m[0]
 
-            if (url === '/resume.pdf') {
-              url = `${window.location.origin}/resume.pdf`
+            if (url === '/resume_august.pdf') {
+              url = `${window.location.origin}/resume_august.pdf`
             }
 
             const range = new monaco.Range(

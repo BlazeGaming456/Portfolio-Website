@@ -42,7 +42,7 @@ export default function Footer({id}) {
             </a>
 
             <a
-              href="/resume.pdf"
+              href="/resume_august.pdf"
               download
               className="flex items-center gap-2 text-white hover:text-[#00f5a0] transition-colors duration-300"
             >
